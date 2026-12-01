@@ -1,7 +1,8 @@
 [package]
 name = "epub2azw3-win"
 version = "0.1.0"
-edition = "2021"
+edition = "2026"
+license = "MIT"
 
 [dependencies]
 anyhow = "1.0"
