@@ -1,0 +1,17 @@
+[package]
+name = "epub2azw3-win"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+anyhow = "1.0"
+eframe = "0.37"
+epub3-kindle = "0.5"
+regex = "1.11"
+rfd = "0.17"
+zip = { version = "2.2", default-features = false, features = ["deflate"] }
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true

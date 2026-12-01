@@ -1,0 +1,36 @@
+# Rust build outputs & Windows debug symbols
+/target/
+**/*.rs.bk
+*.pdb
+*.exe
+
+# Local test eBooks & fonts (prevents accidentally uploading copyrighted books)
+*.epub
+*.azw3
+*.mobi
+*.kfx
+*.pdf
+*.ttf
+*.otf
+*.woff
+*.woff2
+
+# Windows & OS junk
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+.DS_Store
+
+# IDE & editor settings
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# Environment & local secrets
+.env
+.env.*
